@@ -34,7 +34,7 @@ jobs:
         run: scripts/run uvx ruff@latest check --output-format=github .
 
       - name: Types, as the newest checker sees them
-        run: scripts/run uvx --with types-setuptools mypy@latest
+        run: scripts/run uvx --with types-setuptools --with pygame-ce mypy@latest
 
   quotes:
     name: Every quote against the manual it names
